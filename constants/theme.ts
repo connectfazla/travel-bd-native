@@ -1,0 +1,17 @@
+export const Colors = {
+  ink: '#0F1F17',
+  paper: '#F5F1E8',
+  paperWarm: '#EDE6D3',
+  moss: '#2D5A3D',
+  mossDeep: '#1A3D28',
+  terracotta: '#C2734A',
+  ochre: '#D4A04A',
+  rust: '#A85A3C',
+  sage: '#8FA88B',
+  water: '#6B8FA5',
+  mapBg: '#0F1F17',
+  districtDefault: '#EDE6D3',
+  districtVisited: '#2D5A3D',
+  districtWishlist: '#C2734A',
+  districtBorder: '#0F1F17',
+} as const;
